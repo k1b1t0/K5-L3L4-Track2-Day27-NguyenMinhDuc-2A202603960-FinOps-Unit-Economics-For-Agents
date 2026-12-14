@@ -26,3 +26,6 @@ htmlcov/
 .idea/
 .DS_Store
 instructor_solutions/
+
+# Draft / working notes
+draft/
